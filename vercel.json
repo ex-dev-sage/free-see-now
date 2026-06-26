@@ -1,8 +1,39 @@
 {
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/steamy-leak", "destination": "/index.html" },
+    { "source": "/private-drop", "destination": "/index.html" },
+    { "source": "/full-leak", "destination": "/index.html" },
+    { "source": "/naughty-viral", "destination": "/index.html" },
+    { "source": "/hot-leaked", "destination": "/index.html" },
+    { "source": "/private-show", "destination": "/index.html" },
+    { "source": "/uncensored-leak", "destination": "/index.html" },
+    { "source": "/naughty-drop", "destination": "/index.html" },
+    { "source": "/viral-nsfw", "destination": "/index.html" },
+    { "source": "/leaked-onlyfans", "destination": "/index.html" },
+    { "source": "/secret-session", "destination": "/index.html" },
+    { "source": "/raw-leak", "destination": "/index.html" },
+    { "source": "/xxx-exclusive", "destination": "/index.html" },
+    { "source": "/hidden-hot", "destination": "/index.html" },
+    { "source": "/vip-uncut", "destination": "/index.html" },
+    { "source": "/fresh-leak", "destination": "/index.html" },
+    { "source": "/private-xxx", "destination": "/index.html" },
+    { "source": "/hot-behind-scenes", "destination": "/index.html" },
+    { "source": "/leaked-raw", "destination": "/index.html" },
+    { "source": "/onlyfans-exclusive", "destination": "/index.html" },
+    { "source": "/spicy-reels", "destination": "/index.html" },
+    { "source": "/unlock-video", "destination": "/index.html" },
+    { "source": "/forbidden-footage", "destination": "/index.html" },
+    { "source": "/naughty-vault", "destination": "/index.html" },
+    { "source": "/cam-leak", "destination": "/index.html" },
+    { "source": "/hot-private", "destination": "/index.html" },
+    { "source": "/viral-uncensored", "destination": "/index.html" },
+    { "source": "/exclusive-raw", "destination": "/index.html" },
+    { "source": "/leaked-hotness", "destination": "/index.html" },
+    { "source": "/midnight-leak", "destination": "/index.html" },
+    { "source": "/fan-favorite", "destination": "/index.html" },
+    { "source": "/sensual-drop", "destination": "/index.html" },
+    { "source": "/members-exclusive", "destination": "/index.html" },
+    { "source": "/underground-leak", "destination": "/index.html" },
+    { "source": "/private-hot-reel", "destination": "/index.html" }
   ]
 }
