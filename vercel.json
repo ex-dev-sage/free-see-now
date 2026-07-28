@@ -36,8 +36,8 @@
     { "source": "/private-collection", "destination": "/index.html" },
     { "source": "/featured-reels", "destination": "/index.html" },
     { "source": "/member-broadcast", "destination": "/index.html" },
-    { "source": "/hidden-gems", "destination": "/index.html" }
-	{ "source": "/members-exclusive", "destination": "/index.html" }
+    { "source": "/hidden-gems", "destination": "/index.html" },
+	{ "source": "/members-exclusive", "destination": "/index.html" },
 	{ "source": "/midnight-leak", "destination": "/index.html" }
   ]
 }
